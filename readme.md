@@ -38,7 +38,7 @@ Create an input file named `extracted_prns.csv` in the root folder containing a 
 
 ### 2. Run the Script
 
-    python 4.py
+    python main.py
 
 ### 3. Follow Terminal Prompts
 - Choose `Seat No` or `PRN No` when prompted.
